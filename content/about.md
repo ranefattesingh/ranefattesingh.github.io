@@ -1,35 +1,37 @@
 ---
 title: "About"
-draft: false
+description: "Fattesingh Rane: senior backend engineer building high-throughput distributed systems in Go."
+ShowReadingTime: false
+ShowPostNavLinks: false
 ---
 
-Hi, I'm Fattesingh Rane.
+Hi, I'm **Fattesingh Rane**, a senior backend engineer based in Bengaluru with 7+ years of experience, 4.5+ of them in Go.
 
-I'm a backend engineer passionate about building reliable, scalable, and maintainable software systems. My interests span distributed systems, event-driven architectures, cloud-native technologies, system design, and AI engineering.
+I build high-throughput distributed systems and event-driven platforms. At **Victoria's Secret & Co** I lead a team that owns personalization and notification platforms serving 10M+ users. Before that I built core services for **GoTo/Gojek's Mercury** campaign platform, which processes 1B+ events a day. I care about latency, reliability, cost and owning systems end to end in production.
 
-Over the years, I've worked on backend services, message-driven systems, and cloud-based applications, with a focus on understanding how large-scale systems behave under real-world conditions.
+Outside work I build things I want to use myself, like [Courier](https://ranefattesingh.github.io/courier/), a local-first, cross-platform API client. I also co-founded [ByChoiceIAS](https://app.bychoiceias.com), an exam-preparation platform.
 
-This blog serves as my digital notebook—a place where I document things I'm learning, building, experimenting with, and occasionally struggling to understand. Writing helps me organize my thoughts, deepen my understanding, and share practical insights with others on a similar journey.
+→ **[Read my full resume](/resume/)** · **[See my projects](/projects/)**
 
-Here you'll find articles on:
+## What I work with
 
-* Backend Engineering
-* Distributed Systems
-* System Design
-* Golang
-* Kubernetes & Cloud-Native Technologies
-* AI Engineering
-* Software Architecture
+- **Languages:** Go, Java (Spring Boot, Apache Beam), SQL
+- **Distributed systems:** Kafka, gRPC, REST, microservices, event-driven architecture
+- **Data:** PostgreSQL, Redis
+- **Cloud & infra:** Kubernetes, Docker, Helm, Terraform, GCP, AWS
+- **Observability:** Prometheus, Grafana, ELK
 
-Currently, I'm exploring:
+## What I'm exploring now
 
-* AI Agents and Agentic Workflows
-* Retrieval-Augmented Generation (RAG)
-* Distributed Systems Design
-* Kubernetes and Cloud-Native Technologies
-* Software Architecture and Scalability
-* Vue.js and Modern Frontend Development
+- AI agents and agentic workflows
+- Retrieval-Augmented Generation (RAG)
+- Distributed systems design at scale
+- Vue.js and modern frontend development
 
-Whether you're here to learn something new, revisit a concept, or follow along with my engineering journey, I hope you find something useful.
+## About this blog
 
-Thanks for stopping by.
+This blog is my engineering notebook: things I'm learning, building, experimenting with and sometimes struggling to understand. Articles are published on [Medium](https://medium.com/@ranefattesingh) and listed here automatically.
+
+## Get in touch
+
+The best ways to reach me are [LinkedIn](https://linkedin.com/in/ranefattesingh) or {{< email "email" >}}. Code lives on [GitHub](https://github.com/ranefattesingh).

@@ -4,11 +4,15 @@ on:
   workflow_dispatch:
 
   schedule:
-    # Every 6 hours
-    - cron: "0 */6 * * *"
+    # Daily at 01:30 UTC (07:00 IST)
+    - cron: "30 1 * * *"
 
 permissions:
   contents: write
+
+concurrency:
+  group: medium-sync
+  cancel-in-progress: false
 
 jobs:
   sync-medium:
@@ -16,10 +20,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.x"
 
@@ -27,7 +31,7 @@ jobs:
         env:
           MEDIUM_USERNAME: ${{ secrets.MEDIUM_USERNAME }}
         run: |
-          python .github/scripts/sync-medium.py
+          python -I .github/scripts/sync-medium.py
 
       - name: Commit changes
         run: |

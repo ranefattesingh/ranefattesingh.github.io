@@ -1,0 +1,5 @@
+{{- /* Usage: {{< email >}} shows the address; {{< email "text" >}} uses custom link text.
+       The address comes from params.email in hugo.yaml. */ -}}
+{{- with site.Params.email -}}
+<a href="mailto:{{ . }}">{{ $.Get 0 | default . }}</a>
+{{- end -}}
