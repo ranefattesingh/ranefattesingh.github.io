@@ -2,17 +2,26 @@ baseURL: "https://ranefattesingh.github.io/"
 languageCode: "en-us"
 title: "Fattesingh Rane"
 theme: "PaperMod"
-paginate: 5
 
 enableRobotsTXT: true
+enableGitInfo: true # "last modified" dates on pages from git history
+
+pagination:
+  pagerSize: 10
+
+# Tags come from Medium categories (see .github/scripts/sync-medium.py)
+taxonomies:
+  tag: tags
 
 params:
-  env: production 
+  env: production
   title: Fattesingh Rane
-  description: "Documenting my journey through backend engineering, distributed systems, system design, and AI."
-  keywords: [Backend Engineering, Golang, Distributed Systems, System Design, AI, Kubernetes, Software Architecture]
+  description: "Senior backend engineer writing about Go, distributed systems, system design, Linux and AI engineering."
+  keywords: [Fattesingh Rane, Backend Engineering, Golang, Distributed Systems, System Design, AI, Kubernetes, Linux, Software Architecture]
   author: Fattesingh Rane
-  images: ["<link or path of image for opengraph, twitter-cards>"]
+  # Used for link previews (Open Graph / Twitter cards) when a page has no cover image
+  images: ["https://github.com/ranefattesingh.png"]
+  mainSections: [posts]
   DateFormat: "January 2, 2006"
   defaultTheme: auto # dark, light
   disableThemeToggle: false
@@ -23,52 +32,64 @@ params:
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
   ShowRssButtonInSectionTermList: true
+  ShowFullTextinRSS: false
+
+  assets:
+    favicon: "https://github.com/ranefattesingh.png"
+    favicon16x16: "https://github.com/ranefattesingh.png?size=16"
+    favicon32x32: "https://github.com/ranefattesingh.png?size=32"
+    apple_touch_icon: "https://github.com/ranefattesingh.png"
 
   label:
     text: "Fattesingh Rane"
-    # icon: /apple-touch-icon.png
-    # iconHeight: 35
 
-    # profile-mode
   profileMode:
-    enabled: true # needs to be explicitly set
+    enabled: true
     title: Fattesingh Rane
-    subtitle: "Backend Engineer • Distributed Systems • AI • Continuous Learning"
+    subtitle: "Senior Backend Engineer · Go · Kafka · Kubernetes · Distributed Systems"
     imageUrl: "https://github.com/ranefattesingh.png"
-    imageWidth: 150 
+    imageWidth: 150
     imageHeight: 150
-    imageTitle: my image
+    imageTitle: Fattesingh Rane
     buttons:
-      - name: Blogs
-        url: /posts
+      - name: Blog
+        url: /posts/
+      - name: Resume
+        url: /resume/
       - name: Projects
-        url: /projects
-
-  homeInfoParams:
-    Title: "Hello there \U0001F44B"
-    Content: Welcome to my personal blogs
+        url: /projects/
+      - name: About
+        url: /about/
 
   socialIcons:
     - name: github
       url: "https://github.com/ranefattesingh"
     - name: linkedin
       url: "https://linkedin.com/in/ranefattesingh"
+    - name: medium
+      url: "https://medium.com/@ranefattesingh"
     - name: email
       url: "mailto:ranefattesingh@hotmail.com"
+    - name: rss
+      url: "/posts/index.xml"
 
 menu:
   main:
-    - identifier: home
-      name: Home
-      url: /
-      weight: 10
     - identifier: posts
-      name: Posts
+      name: Blog
       url: /posts/
-      weight: 20
+      weight: 10
+    - identifier: resume
+      name: Resume
+      url: /resume/
+      weight: 15
     - identifier: projects
       name: Projects
       url: /projects/
+      weight: 20
+    - identifier: tags
+      name: Tags
+      url: /tags/
       weight: 30
     - identifier: about
       name: About

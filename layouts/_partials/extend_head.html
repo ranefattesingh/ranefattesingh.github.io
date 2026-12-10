@@ -1,0 +1,6 @@
+{{- /* Medium-synced posts are stubs: send anyone who lands on one (old links,
+       search results, RSS readers) straight to the original article.
+       canonicalURL + robotsNoIndex in front matter point search engines there. */ -}}
+{{- if and .IsPage .Params.externalUrl }}
+<meta http-equiv="refresh" content="0; url={{ .Params.externalUrl }}">
+{{- end }}

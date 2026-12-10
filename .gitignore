@@ -1,0 +1,16 @@
+# Hugo build output (CI builds its own)
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+
+# Private files (e.g. original resume PDF with phone number). Never committed.
+/_private/

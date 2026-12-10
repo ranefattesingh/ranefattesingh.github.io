@@ -1,0 +1,110 @@
+{{- /* Renders data/resume.yaml. Used by content/resume.md (layout: resume).
+       Styles: assets/css/extended/resume.css (screen + print). */ -}}
+{{- define "main" }}
+{{- $r := hugo.Data.resume }}
+{{- $b := $r.basics }}
+
+<article class="resume">
+  <header class="resume-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="resume-name">{{ $b.name }}</h1>
+    <p class="resume-role">{{ $b.title }} · {{ $b.location }}</p>
+    <ul class="resume-contact">
+      <li><a href="mailto:{{ $b.email }}">{{ $b.email }}</a></li>
+      {{- range $b.links }}
+      <li><a href="{{ .url }}" rel="noopener">{{ .label }}</a></li>
+      {{- end }}
+    </ul>
+  </header>
+
+  <section class="resume-section resume-summary">
+    <p>{{ $b.summary | markdownify }}</p>
+  </section>
+
+  <section class="resume-section">
+    <h2>Technical Skills</h2>
+    <dl class="resume-skills">
+      {{- range $r.skills }}
+      <dt>{{ .label }}</dt>
+      <dd>{{ .items }}</dd>
+      {{- end }}
+    </dl>
+  </section>
+
+  <section class="resume-section">
+    <h2>Experience</h2>
+    {{- range $r.experience }}
+    <div class="resume-entry">
+      <div class="resume-entry-head">
+        <h3>{{ .role }} <span class="resume-at">· {{ .company }}</span></h3>
+        <span class="resume-dates">{{ .start }} – {{ .end }}</span>
+      </div>
+      <ul>
+        {{- range .highlights }}
+        <li>{{ . | markdownify }}</li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+  </section>
+
+  {{- with $r.earlier }}
+  <section class="resume-section">
+    <h2>Earlier Experience</h2>
+    <ul class="resume-compact">
+      {{- range . }}
+      <li>
+        <div class="resume-entry-head">
+          <span><strong>{{ .company }}</strong> · {{ .role }}</span>
+          <span class="resume-dates">{{ .start }} – {{ .end }}</span>
+        </div>
+        <span class="resume-muted">{{ .summary | markdownify }}</span>
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  {{- with $r.side_projects }}
+  <section class="resume-section">
+    <h2>Side Products</h2>
+    {{- range . }}
+    <div class="resume-entry">
+      <div class="resume-entry-head">
+        <h3>{{ with .url }}<a href="{{ . }}" rel="noopener">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}
+          <span class="resume-at">· {{ .role }}</span></h3>
+      </div>
+      <ul>
+        {{- range .highlights }}
+        <li>{{ . | markdownify }}</li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+  </section>
+  {{- end }}
+
+  {{- with $r.achievements }}
+  <section class="resume-section">
+    <h2>Achievements</h2>
+    <ul>
+      {{- range . }}
+      <li>{{ . | markdownify }}</li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  {{- with $r.education }}
+  <section class="resume-section">
+    <h2>Education</h2>
+    {{- range . }}
+    <div class="resume-entry-head">
+      <span><strong>{{ .degree }}</strong>, {{ .school }}</span>
+      <span class="resume-dates">{{ .start }} – {{ .end }}</span>
+    </div>
+    {{- end }}
+  </section>
+  {{- end }}
+</article>
+{{- end }}{{/* end main */}}

@@ -1,0 +1,128 @@
+# Single source of truth for /resume/ (rendered by layouts/resume.html).
+# Edit this file to update the resume page; printing the page (Ctrl+P) gives a
+# clean, PDF-ready layout too.
+#
+# Text fields accept inline Markdown (**bold**, [links](https://…)).
+# Do NOT add a phone number: this repository and the site are public.
+
+basics:
+  name: Fattesingh Rane
+  title: Senior Backend Engineer
+  location: Bengaluru, India
+  email: ranefattesingh@hotmail.com
+  links:
+    - label: linkedin.com/in/ranefattesingh
+      url: https://linkedin.com/in/ranefattesingh
+  summary: >-
+    Senior Backend Engineer with **7+ years** of experience, including **4.5+ years in Go**,
+    building high-throughput distributed systems and event-driven platforms. I lead a
+    4-engineer team at Victoria's Secret & Co, owning personalization and notification
+    platforms serving **10M+ users** and processing **2M+ events/day**. Previously built core
+    services for **GoTo/Gojek's Mercury platform** processing **1B+ events/day**. Experienced in
+    system architecture, performance optimization, Kubernetes and end-to-end production ownership.
+
+skills:
+  - label: Languages
+    items: Go (4.5+ years), Java (Spring Boot, Spring MVC, Apache Beam), SQL
+  - label: Distributed Systems
+    items: Kafka, gRPC, REST, Microservices, Event-driven Architecture, Idempotency, Retries, DLQs, Caching
+  - label: Data Stores
+    items: PostgreSQL, Redis
+  - label: Cloud & Infra
+    items: Kubernetes, Docker, Helm, Terraform, GCP, AWS
+  - label: Observability
+    items: Prometheus, Grafana, Cortex, Telegraf, StatsD, ELK
+  - label: Engineering Practice
+    items: System Design, HLD/LLD, RFCs, TDD, Integration Testing, CI/CD
+
+experience:
+  - role: Senior Software Engineer
+    company: Victoria's Secret & Co
+    start: Sep 2023
+    end: Present
+    highlights:
+      - >-
+        **Led a 4-engineer team** responsible for 10 Marketing & Personalization services,
+        driving architecture, design documentation, production ownership and on-call.
+        Mentored 2 engineers and conducted 20+ backend interviews.
+      - >-
+        **Re-architected the recommendation service serving 10M+ users**, reducing p99 latency
+        by 70% (450ms → 130ms) while sustaining 3K RPS at 20x holiday traffic. Introduced
+        Redis-precomputed candidates, parallel Adobe Target fan-out and graceful fallbacks.
+      - >-
+        **Owned Kafka-based transactional notification services** processing 2M+ events/day
+        across 50K–100K daily orders, achieving 99.95% delivery success and sub-30s p95 latency
+        through 20x holiday peaks using idempotent consumers, retries and dead-letter queues.
+      - >-
+        **Built SmartShip, a Java/Spring Boot parcel-label platform** deployed across 700+ US
+        stores and distribution centres, processing 150K labels/day and scaling to 20x during
+        holiday peaks. Owned gateway, authentication, bulk label generation and printer integrations.
+      - >-
+        **Reduced Kubernetes compute costs by 40%** (25 → 15 pods), saving $50K annually through
+        resource right-sizing and Prometheus-driven HPA tuning. Led capacity planning for 20x
+        holiday traffic and 100x load tests with zero SLO breaches.
+      - >-
+        **Built a Go-based integration-testing framework** with YAML-defined scenarios and
+        Dockerized dependencies, adopted across 40+ services and 6 teams. **Reduced failed
+        deployments by 35%** through automated detection of upstream API contract violations
+        before release.
+
+  - role: Software Engineer
+    company: Skuad (contracted to GoTo / Gojek)
+    start: Jul 2022
+    end: Sep 2023
+    highlights:
+      - >-
+        **Built Journey Service from scratch** in Go, PostgreSQL and Redis for Mercury, GoTo's
+        campaign platform processing 1B+ events/day and delivering 2B+ messages/month to 130M devices.
+      - >-
+        **Designed a Redis-backed read path serving 35 Dataflow jobs** polling every 15 seconds
+        across 100–200+ live journeys, maintaining high cache efficiency and stable PostgreSQL load.
+      - >-
+        Developed Java-based Apache Beam/Dataflow streaming pipelines comprising 35
+        event-filtering jobs and Journey/Delay processors, autoscaling to ~25K events/sec.
+        Built a GCS-to-Kafka backfill pipeline supporting up to 7 days of historical event replay.
+      - >-
+        **Reduced Dataflow deployment time 6x** (3 hours → 30 minutes) by rebuilding the
+        pipeline-runner CLI in Go using Cobra, and added monitoring and alerting.
+
+earlier:
+  - company: GYTWorkz Technologies
+    role: SDE I
+    start: Apr 2022
+    end: Jun 2022
+    summary: Developed Go/Gin services and authentication for a 7-service e-commerce platform on AWS.
+  - company: Designway
+    role: .NET Developer
+    start: May 2021
+    end: Dec 2021
+    summary: Developed Java/Spring Boot services for insurance quote and policy data exchange.
+  - company: Open Destinations
+    role: Software Developer
+    start: Jul 2019
+    end: May 2021
+    summary: Developed Java/Spring MVC rail operations modules and automated seat assignment for 150+ tour operators.
+
+side_projects:
+  - name: ByChoiceIAS
+    role: Co-founder & Backend Engineer
+    url: https://app.bychoiceias.com
+    highlights:
+      - >-
+        Co-founded a freemium exam-preparation platform with **7K+ users**, 20K+ Instagram
+        community members and **~700 paying customers**. Built its Go/Gin and PostgreSQL
+        backend, including timed exams, Razorpay payments and automated question ingestion.
+
+achievements:
+  - Acknowledged in *gRPC Go for Professionals* (Packt, 2023) for technical review of its Go code.
+  - Published a feature-extraction method for review classification (IEEE, 2019).
+  - >-
+    Author of [SimpleDataSerialization](https://www.nuget.org/packages/SimpleDataSerialization),
+    an open-source .NET library that converts complex XML to typed objects and back
+    (**2.5K+ NuGet downloads**).
+
+education:
+  - degree: B.E. Computer Engineering
+    school: Agnel Institute of Technology and Design, Goa
+    start: "2015"
+    end: "2019"
