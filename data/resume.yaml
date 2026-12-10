@@ -4,12 +4,12 @@
 #
 # Text fields accept inline Markdown (**bold**, [links](https://…)).
 # Do NOT add a phone number: this repository and the site are public.
+# Email comes from params.email in hugo.yaml.
 
 basics:
   name: Fattesingh Rane
   title: Senior Backend Engineer
   location: Bengaluru, India
-  email: ranefattesingh@hotmail.com
   links:
     - label: linkedin.com/in/ranefattesingh
       url: https://linkedin.com/in/ranefattesingh

@@ -19,6 +19,9 @@ params:
   description: "Senior backend engineer writing about Go, distributed systems, system design, Linux and AI engineering."
   keywords: [Fattesingh Rane, Backend Engineering, Golang, Distributed Systems, System Design, AI, Kubernetes, Linux, Software Architecture]
   author: Fattesingh Rane
+  # Public contact address: the ONLY place it is set. Used by the email icon,
+  # the resume page (data/resume.yaml) and the {{< email >}} shortcode.
+  email: ranefattesingh@hotmail.com
   # Used for link previews (Open Graph / Twitter cards) when a page has no cover image
   images: ["https://github.com/ranefattesingh.png"]
   mainSections: [posts]
@@ -68,8 +71,7 @@ params:
       url: "https://linkedin.com/in/ranefattesingh"
     - name: medium
       url: "https://medium.com/@ranefattesingh"
-    - name: email
-      url: "mailto:ranefattesingh@hotmail.com"
+    - name: email # url comes from params.email (layouts/_partials/social_icons.html)
     - name: rss
       url: "/posts/index.xml"
 

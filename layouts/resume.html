@@ -10,7 +10,9 @@
     <h1 class="resume-name">{{ $b.name }}</h1>
     <p class="resume-role">{{ $b.title }} · {{ $b.location }}</p>
     <ul class="resume-contact">
-      <li><a href="mailto:{{ $b.email }}">{{ $b.email }}</a></li>
+      {{- with site.Params.email }}
+      <li><a href="mailto:{{ . }}">{{ . }}</a></li>
+      {{- end }}
       {{- range $b.links }}
       <li><a href="{{ .url }}" rel="noopener">{{ .label }}</a></li>
       {{- end }}

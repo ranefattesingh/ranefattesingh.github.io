@@ -15,6 +15,7 @@ cover:
   image: "https://cdn-images-1.medium.com/max/1024/1*q1TbAPyb4mLcyBTxXzQLFg.png"
   alt: "How to enable Secure Boot in Arch Linux"
   hiddenInSingle: true
+  hiddenInList: true
 ShowReadingTime: false
 ShowShareButtons: false
 ---

@@ -34,4 +34,4 @@ This blog is my engineering notebook: things I'm learning, building, experimenti
 
 ## Get in touch
 
-The best ways to reach me are [LinkedIn](https://linkedin.com/in/ranefattesingh) or [email](mailto:ranefattesingh@hotmail.com). Code lives on [GitHub](https://github.com/ranefattesingh).
+The best ways to reach me are [LinkedIn](https://linkedin.com/in/ranefattesingh) or {{< email "email" >}}. Code lives on [GitHub](https://github.com/ranefattesingh).

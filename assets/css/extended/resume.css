@@ -2,7 +2,7 @@
    Uses the theme's CSS variables so light/dark mode just work. */
 
 .resume {
-    --resume-accent: #2f6fd6;
+    --resume-accent: #2560c4;
 }
 :root[data-theme="dark"] .resume {
     --resume-accent: #7aa7ff;

@@ -15,6 +15,7 @@ cover:
   image: "https://cdn-images-1.medium.com/max/1024/1*_cfdpwrJOMwNIJaKlBL4Xg.png"
   alt: "How to install Arch Linux on First Attempt"
   hiddenInSingle: true
+  hiddenInList: true
 ShowReadingTime: false
 ShowShareButtons: false
 ---

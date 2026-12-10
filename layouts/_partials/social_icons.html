@@ -1,0 +1,16 @@
+{{- /* Override of themes/PaperMod/layouts/_partials/social_icons.html (154d006).
+       Changes: the "email" icon takes its address from params.email, and
+       mailto links don't open a new tab. */ -}}
+<div class="social-icons" {{ with .align}}align="{{.}}" {{- end }}>
+    {{- range site.Params.socialIcons }}
+    {{- $url := trim (.url | default "") " " }}
+    {{- if and (eq .name "email") site.Params.email }}
+    {{- $url = printf "mailto:%s" site.Params.email }}
+    {{- end }}
+    {{- $external := not (hasPrefix $url "mailto:") }}
+    <a href="{{ $url | safeURL }}" {{ if $external }}target="_blank" {{ end }}rel="noopener noreferrer me"
+        title="{{ (.title | default .name) | title }}">
+        {{ partial "svg.html" . }}
+    </a>
+    {{- end }}
+</div>

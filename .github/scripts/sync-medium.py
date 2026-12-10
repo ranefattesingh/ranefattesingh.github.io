@@ -161,6 +161,7 @@ def render(item: dict) -> str:
             f"  image: {q(item['image'])}",
             f"  alt: {q(item['image_alt'] or item['title'])}",
             "  hiddenInSingle: true",
+            "  hiddenInList: true",  # keeps cards compact; still used for link previews
         ]
     lines += [
         "ShowReadingTime: false",

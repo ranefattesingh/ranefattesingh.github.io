@@ -15,6 +15,7 @@ cover:
   image: "https://cdn-images-1.medium.com/max/1024/1*WGks7dUWmwatBq2L-fITIw.png"
   alt: "How to Change the GDM Login Screen Background in Ubuntu 26.04"
   hiddenInSingle: true
+  hiddenInList: true
 ShowReadingTime: false
 ShowShareButtons: false
 ---

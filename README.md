@@ -21,6 +21,12 @@ Notes on the sync:
 - Add `mediumSync: false` to a post's front matter to stop the sync from overwriting it.
 - Requires the repository secret `MEDIUM_USERNAME`.
 
+## Editing
+
+- **Resume:** edit `data/resume.yaml`. It renders `/resume/` (layout `layouts/resume.html`, styles `assets/css/extended/resume.css`, print-ready with Ctrl+P). Never add a phone number; the repo is public.
+- **Contact email:** set once as `params.email` in `hugo.yaml`. The email icon, resume and `{{< email >}}` shortcode all use it.
+- **Projects / About:** `content/projects.md`, `content/about.md`.
+
 ## Local development
 
 ```bash
